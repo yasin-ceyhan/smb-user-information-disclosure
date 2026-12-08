@@ -1,0 +1,8 @@
+PING 10.225.199.95 (10.225.199.95) 56(84) bytes of data.
+64 bytes from 10.225.199.95: icmp_seq=1 ttl=128 time=8.99 ms
+64 bytes from 10.225.199.95: icmp_seq=2 ttl=128 time=9.25 ms
+64 bytes from 10.225.199.95: icmp_seq=3 ttl=128 time=13.3 ms
+
+--- 10.225.199.95 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+rtt min/avg/max/mdev = 8.994/10.516/13.302/1.972 ms
